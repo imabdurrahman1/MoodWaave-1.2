@@ -1,4 +1,4 @@
-# MOODWAAVE: Lightweight, High-Efficiency Music Genre and Emotion Analysis on Edge CPU Hardware
+# MOODWAAVE: A Leakage-Aware Measurement Study of Cost and Accuracy in CPU-Only Music Genre and Emotion Analysis
 
 [![DOI](https://zenodo.org/badge/1449926159.svg)](https://doi.org/10.5281/zenodo.24047490)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -390,7 +390,7 @@ If you use the MOODWAAVE architecture, feature representations, or conformal pre
 ```bibtex
 @article{moodwaave2026,
   author    = {Abdur Rahman M},
-  title     = {MOODWAAVE: Lightweight, High-Efficiency Music Genre and Emotion Analysis on Edge CPU Hardware},
+  title     = {MOODWAAVE: A Leakage-Aware Measurement Study of Cost and Accuracy in CPU-Only Music Genre and Emotion Analysis},
   journal   = {[Journal / Conference Venue Placeholder, e.g., IEEE Transactions on Audio, Speech, and Language Processing / ISMIR]},
   year      = {2026},
   month     = {11},

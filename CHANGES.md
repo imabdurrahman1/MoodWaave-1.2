@@ -1,7 +1,7 @@
 # MOODWAAVE Release Changelog
 
-* **Updated Release Author Metadata**:
-  - Updated `.zenodo.json`, `CITATION.cff`, and `README.md` author/creator placeholders to `Abdur Rahman M` (Vellore Institute of Technology).
+* **Updated Release Author & Title Metadata**:
+  - Updated `.zenodo.json`, `CITATION.cff`, and `README.md` author/creator placeholders to `Abdur Rahman M` (Vellore Institute of Technology) and aligned the main title with the final paper (`MOODWAAVE: A Leakage-Aware Measurement Study of Cost and Accuracy in CPU-Only Music Genre and Emotion Analysis`).
 
 ## TASK R5-A — Consistency Fixes, Vector Figures & Supplementary Conformal Material (2026-11-27)
 
