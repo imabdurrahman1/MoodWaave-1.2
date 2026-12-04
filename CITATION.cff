@@ -3,18 +3,14 @@ message: "If you use the MOODWAAVE architecture, benchmark methodology, or pre-e
 title: "MOODWAAVE: Lightweight, High-Efficiency Music Genre and Emotion Analysis on Edge CPU Hardware"
 doi: "10.5281/zenodo.24047490"
 authors:
-  - family-names: "[Author Lastname]"
-    given-names: "[Author Firstname]"
-    orcid: "https://orcid.org/0000-0000-0000-0000"
-  - family-names: "[Author Lastname]"
-    given-names: "[Author Firstname]"
+  - family-names: "M"
+    given-names: "Abdur Rahman"
+    affiliation: "Vellore Institute of Technology"
 preferred-citation:
   type: article
   authors:
-    - family-names: "[Author Lastname]"
-      given-names: "[Author Firstname]"
-    - family-names: "[Author Lastname]"
-      given-names: "[Author Firstname]"
+    - family-names: "M"
+      given-names: "Abdur Rahman"
   title: "MOODWAAVE: Lightweight, High-Efficiency Music Genre and Emotion Analysis on Edge CPU Hardware"
   journal: "[Journal / Conference Venue Placeholder, e.g., IEEE Transactions on Audio, Speech, and Language Processing / ISMIR]"
   year: 2026

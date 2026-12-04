@@ -1,5 +1,28 @@
 # MOODWAAVE Release Changelog
 
+* **Updated Release Author Metadata**:
+  - Updated `.zenodo.json`, `CITATION.cff`, and `README.md` author/creator placeholders to `Abdur Rahman M` (Vellore Institute of Technology).
+
+## TASK R5-A — Consistency Fixes, Vector Figures & Supplementary Conformal Material (2026-11-27)
+
+* **Corrected Unsourced `SmallMelCNN` Value (`0.5841 ± 0.0521`)**:
+  - Updated `experiments/rev3_b_embeddings/gtzan_r3b_summary.csv` and `release/tables/r3b_gtzan_summary.csv` so the `SmallMelCNN` row reports the verified `rev2_p5_deep` 3-seed, 15-epoch values (`0.5540 ± 0.0279` single-seed mean, `0.5362 ± 0.0182` Macro-F1; `58.62%` seed-averaged logits ensemble) and explicitly marks `eval_protocol = fixed_split_only (Kereliuk-Sturm 442/290; NOT CV)`.
+  - Updated `release/README.md` and `README.md` (line 62) to remove the unsupported `"5 seeds, 50 epochs; 58.41% accuracy"` claim and replace it with the verified 3-seed, 15-epoch figures.
+* **Added Publication Vector Figures (`release/figures/*.pdf` + `*_data.csv`)**:
+  - `fig1a_gtzan_leakage.pdf` (+ `_data.csv`): GTZAN accuracy across 4 protocols (Full-113, Lite-71, Random Forest).
+  - `fig1b_pmemo_leakage.pdf` (+ `_data.csv`): PMEmo valence & arousal $R^2$ (Full-113 and Lite-71 only).
+  - `fig2_tonnetz_cost.pdf` (+ `_data.csv`): Per-group extraction cost on GTZAN (Standalone vs. Shared STFT).
+  - `fig3a_gtzan_latency_breakdown.pdf` (+ `_data.csv`): GTZAN horizontal stacked latency breakdown for the 6 final-timing pipelines.
+  - `fig3b_latency_vs_size.pdf` (+ `_data.csv`): GTZAN latency vs. total model size (log-log) for the 6 final-timing pipelines.
+  - `fig4a_genre_acc_vs_latency.pdf` (+ `_data.csv`): Genre CV accuracy vs. GTZAN latency (SmallMelCNN excluded).
+  - `fig4b_valence_r2_vs_latency.pdf` (+ `_data.csv`): PMEmo valence $R^2$ vs. latency (PANNs excluded).
+  - `supp_conformal_g1_coverage_vs_size.pdf` (+ `_data.csv`): G1 conformal coverage vs. mean set size (M1–M6 + Constant-$k$).
+  - Added extra model-size and arousal panels in `release/figures/extra/` (`fig4c_genre_acc_vs_size.pdf`, `fig4d_valence_r2_vs_size.pdf`, `fig4e_arousal_r2_vs_latency.pdf`, `fig4f_arousal_r2_vs_size.pdf` + `*_data.csv`).
+* **Added Supplementary Conformal Material**:
+  - Created `release/supplementary_conformal.md` containing definitions of M1–M6 and G1–G3, full Table IX across all nominal levels (0.50–0.95) and grids (G1–G3), the G1 coverage-vs-set-size figure link, and verbatim analysis text. Linked from `release/README.md` and `README.md`.
+
+---
+
 ## Version 1.0.0 — Comprehensive Reproduction Suite Update (2026-11-03)
 
 This release consolidates all research phases of the **MOODWAAVE** architecture, incorporating the foundational Rev2 consolidation, extensive statistical audits (Rev3-A), foundation model comparisons (Rev3-B), cross-dataset generalizability evaluations (Rev3-C), and a turnkey cross-platform benchmarking suite (Rev3-D).

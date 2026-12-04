@@ -1,0 +1,7 @@
+track_id,rel_path,stage,error
+98565,fma_small/098/098565.mp3,decode_remote,Unspecified internal error.
+98567,fma_small/098/098567.mp3,decode_remote,Unspecified internal error.
+98569,fma_small/098/098569.mp3,decode_remote,Unspecified internal error.
+99134,fma_small/099/099134.mp3,decode_remote,Error opening <_io.BytesIO object at 0x000001A127075800>: File does not exist or is not a regular file (possibly a pipe?).
+108925,fma_small/108/108925.mp3,decode_remote,Error opening <_io.BytesIO object at 0x000001A12A16F0B0>: File does not exist or is not a regular file (possibly a pipe?).
+133297,fma_small/133/133297.mp3,decode_remote,Error opening <_io.BytesIO object at 0x000001A129DDA9D0>: File does not exist or is not a regular file (possibly a pipe?).

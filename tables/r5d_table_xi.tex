@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\caption{Cross-machine single-thread CPU latency comparison (100 GTZAN WAV + 100 PMEmo MP3 tracks, Run 1 forward and Run 2 reverse pooled per dataset). Speed-up = Original / pipeline; Tonnetz share = $(\text{Original} - \text{Full+V1}) / \text{Original}$, shown as GTZAN / PMEmo.}
+\label{tab:colab_timing}
+\centering
+\footnotesize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccc}
+\toprule
+Machine & Pipeline & GTZAN (ms) & PMEmo (ms) & Speed-up GTZAN & Speed-up PMEmo & Tonnetz share (\%) \\
+\midrule
+Laptop (i5-1135G7, Win 11) & Original-113 (Tonnetz V0) & $1763.4 \pm 27.0$ & $1729.0 \pm 235.6$ & 1.0$\times$ & 1.0$\times$ & 86.4 / 83.8 \\
+ & Full-113 + Tonnetz V1 & $240.1 \pm 6.8$ & $279.6 \pm 39.0$ & 7.3$\times$ & 6.2$\times$ & -- \\
+ & MOODWAAVE-Lite-71 & $119.7 \pm 3.5$ & $164.6 \pm 22.7$ & 14.7$\times$ & 10.5$\times$ & -- \\
+\midrule
+Colab (Intel Xeon @ 2.20GHz, Ubuntu 24.04.5) & Original-113 (Tonnetz V0) & $2619.5 \pm 155.5$ & $2556.6 \pm 381.5$ & 1.0$\times$ & 1.0$\times$ & 88.4 / 85.9 \\
+ & Full-113 + Tonnetz V1 & $303.9 \pm 29.6$ & $359.5 \pm 54.9$ & 8.6$\times$ & 7.1$\times$ & -- \\
+ & MOODWAAVE-Lite-71 & $164.3 \pm 22.0$ & $230.3 \pm 39.5$ & 15.9$\times$ & 11.1$\times$ & -- \\
+\bottomrule
+\end{tabular}}
+\end{table*}

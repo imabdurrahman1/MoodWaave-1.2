@@ -1,0 +1,7 @@
+Machine,Pipeline,GTZAN (ms),PMEmo (ms),Speed-up GTZAN,Speed-up PMEmo,Tonnetz share (%)
+"Laptop (i5-1135G7, Win 11)",Original-113 (Tonnetz V0),1763.4 ± 27.0,1729.0 ± 235.6,1.0x,1.0x,86.4 / 83.8
+"Laptop (i5-1135G7, Win 11)",Full-113 + Tonnetz V1,240.1 ± 6.8,279.6 ± 39.0,7.3x,6.2x,--
+"Laptop (i5-1135G7, Win 11)",MOODWAAVE-Lite-71,119.7 ± 3.5,164.6 ± 22.7,14.7x,10.5x,--
+"Colab (Intel Xeon @ 2.20GHz, Ubuntu 24.04.5)",Original-113 (Tonnetz V0),2619.5 ± 155.5,2556.6 ± 381.5,1.0x,1.0x,88.4 / 85.9
+"Colab (Intel Xeon @ 2.20GHz, Ubuntu 24.04.5)",Full-113 + Tonnetz V1,303.9 ± 29.6,359.5 ± 54.9,8.6x,7.1x,--
+"Colab (Intel Xeon @ 2.20GHz, Ubuntu 24.04.5)",MOODWAAVE-Lite-71,164.3 ± 22.0,230.3 ± 39.5,15.9x,11.1x,--

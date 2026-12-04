@@ -1,0 +1,4 @@
+Model name:                              Intel(R) Xeon(R) CPU @ 2.20GHz
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+1

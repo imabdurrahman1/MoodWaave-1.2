@@ -1,0 +1,47 @@
+{
+  "project": "MOODWAAVE",
+  "task": "TASK R5-C Colab Benchmark",
+  "os": "Linux 6.6.159+ (#1 SMP Thu Oct 22 03:07:54 UTC 2026)",
+  "machine": "x86_64",
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "cpu_count_physical": 1,
+  "cpu_count_logical": 2,
+  "ram_gb": 12.67,
+  "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "num_tracks_requested": 100,
+  "repeats_per_track": 3,
+  "pipelines": [
+    "a_orig_113",
+    "b_full_113_v1",
+    "c_lite_71"
+  ],
+  "thread_settings": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "NUMBA_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "torch_threads": 1,
+    "numba_threads": 1
+  },
+  "libraries": {
+    "numpy": "2.4.3",
+    "scipy": "1.17.1",
+    "librosa": "0.11.0",
+    "numba": "0.64.0",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.8.0",
+    "lightgbm": "4.6.0",
+    "soundfile": "0.13.1",
+    "audioread": "3.1.0",
+    "joblib": "1.5.3",
+    "psutil": "7.2.2",
+    "torch": "2.14.1+cpu"
+  },
+  "model_loading": {
+    "model_source": "unpickled_saved_models",
+    "reason": null,
+    "scikit_learn": "1.8.0",
+    "lightgbm": "4.6.0"
+  }
+}

@@ -1,0 +1,7 @@
+group,standalone_ms,standalone_sd_ms,shared_marginal_ms,shared_marginal_sd_ms
+MFCC,31.2,3.15,8.93,2.54
+Chroma,57.92,4.21,38.0,2.99
+Tonnetz,1396.23,50.9,0.43,0.07
+Spectral,152.98,8.39,82.79,4.68
+Contrast,33.92,2.35,10.37,0.77
+Temporal,75.62,9.27,75.62,9.27

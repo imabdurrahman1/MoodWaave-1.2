@@ -1,0 +1,27 @@
+=== Package Installation Status ===
+[PINNED] librosa==0.11.0
+[PINNED] numpy==2.4.3
+[PINNED] scipy==1.17.1
+[PINNED] numba==0.64.0
+[PINNED] pandas==2.3.3
+[PINNED] scikit-learn==1.8.0
+[PINNED] lightgbm==4.6.0
+[PINNED] soundfile==0.13.1
+[PINNED] audioread==3.1.0
+[PINNED] joblib==1.5.3
+[PINNED] psutil==7.2.2
+[PREINSTALLED] torch==2.14.1+cpu
+
+=== Runtime Versions ===
+Python: 3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]
+numpy: 2.4.6
+scipy: 1.17.1
+librosa: 0.11.0
+numba: 0.64.0
+scikit-learn: 1.8.0
+lightgbm: 4.6.0
+soundfile: 0.13.1
+audioread: 3.1.0
+ffmpeg: ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+pandas: 2.3.3
+torch: 2.14.1+cpu

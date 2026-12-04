@@ -1,0 +1,15 @@
+# MOODWAAVE Colab Benchmark Pinned Requirements
+# Versions pinned from experiments/rev2_final_timing/environment.json & local venv
+# Note: librosa==0.11.0 is installed first; if a pin cannot be installed on Colab's Python version,
+# Cell 3 of colab_benchmark.ipynb falls back to the nearest compatible version and logs it.
+librosa==0.11.0
+numpy==2.4.3
+scipy==1.17.1
+numba==0.64.0
+pandas==2.3.3
+scikit-learn==1.8.0
+lightgbm==4.6.0
+soundfile==0.13.1
+audioread==3.1.0
+joblib==1.5.3
+psutil==7.2.2

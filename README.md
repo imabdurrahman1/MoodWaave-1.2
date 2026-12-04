@@ -58,10 +58,10 @@ State-of-the-art deep audio neural networks (e.g., VGGish, PANNs CNN14, MERT-v1-
   - **FMA-Small (800 tracks balanced subset, 566 unique artists)**: LightGBM Full-113 achieves 42.10% ± 2.54% accuracy (Lite-71: 40.59% ± 4.03%, Random Forest: 44.63% ± 0.95%, MLP under-tuned baseline: 39.83% ± 4.67%).
   - **DEAM Emotion Benchmark (1,802 tracks)**: Strict TOST equivalence confirmed between MOODWAAVE-Lite and Full-113 on DEAM Valence (\(\Delta R^2 = -0.0006\), 90% CI: \([-0.0164, +0.0151]\)) within \(\pm 0.02\) margin.
   - **Leakage Penalty Hypothesis**: Leakage drops when transitioning from random to artist-disjoint splits correspond with tracks-per-artist ratios (GTZAN: 3.25 trk/art, -14.6 pp drop; FMA-800: 1.41 trk/art, -3.1 pp drop; PMEmo: 1.92 trk/art, -0.01 \(R^2\) drop). We formulate this strictly as an observational hypothesis.
-* **SmallMelCNN Baseline**:
-  Evaluated on the single fixed Kereliuk & Sturm (2015) split (5 seeds, 50 epochs; 58.41% accuracy, 85.86 ms latency, 0.39 MB parameters), not re-trained across 15 CV folds.
+* **SmallMelCNN Baseline (Fixed Split Only)**:
+  Evaluated on the single fixed Kereliuk & Sturm (2015) split (3 seeds: 42, 43, 44; 15 epochs; 55.40% ± 2.79% single-seed mean, 58.62% seed-averaged logits ensemble, 85.86 ms latency, 0.39 MB parameters), not re-trained across 15 CV folds.
 * **Calibrated Conformal Uncertainty**:
-  Instead of fragile point estimates in Valence-Arousal space, MOODWAAVE integrates split-conformal joint prediction regions mapped to Russell's Circumplex Affect grid. At an 80% nominal confidence level, MOODWAAVE-Lite narrows the prediction down to **2.08 emotion zones** on a 16-zone grid, providing provable finite-sample coverage guarantees.
+  Instead of fragile point estimates in Valence-Arousal space, MOODWAAVE integrates split-conformal joint prediction regions mapped to Russell's Circumplex Affect grid. At an 80% nominal confidence level, MOODWAAVE-Lite narrows the prediction down to **3.25 emotion zones** on a 16-zone grid (G1, LAC) or **1.28 zones** on quadrants (G3, 79.0% singletons), providing provable finite-sample coverage guarantees. See [Supplementary Conformal Material](supplementary_conformal.md) for full method/grid definitions, Table IX, and coverage curves.
 
 ---
 
@@ -389,7 +389,7 @@ If you use the MOODWAAVE architecture, feature representations, or conformal pre
 
 ```bibtex
 @article{moodwaave2026,
-  author    = {[Author Placeholder]},
+  author    = {Abdur Rahman M},
   title     = {MOODWAAVE: Lightweight, High-Efficiency Music Genre and Emotion Analysis on Edge CPU Hardware},
   journal   = {[Journal / Conference Venue Placeholder, e.g., IEEE Transactions on Audio, Speech, and Language Processing / ISMIR]},
   year      = {2026},

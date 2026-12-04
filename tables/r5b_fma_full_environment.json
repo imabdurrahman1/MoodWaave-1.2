@@ -1,0 +1,18 @@
+{
+  "project": "MOODWAAVE",
+  "task": "TASK R5-B: Full fma_small leakage check (Lite-71)",
+  "os": "Windows 11 (10.0.26200)",
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "logical_cores": 8,
+  "physical_cores": 4,
+  "ram_gb": 7.75,
+  "libraries": {
+    "numpy": "2.4.3",
+    "pandas": "2.3.3",
+    "librosa": "0.11.0",
+    "soundfile": "0.13.1",
+    "scikit-learn": "1.8.0",
+    "lightgbm": "4.6.0"
+  }
+}
